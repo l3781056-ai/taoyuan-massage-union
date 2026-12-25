@@ -1,0 +1,26 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: home
+    label: 工會首頁 (index.html)
+    type: file
+    path: index.html
+    format: raw
+  - name: news
+    label: 最新消息與公告
+    type: collection
+    path: news
+    view:
+      fields: [title, date]
+    fields:
+      - name: title
+        label: 公告標題
+        type: string
+        required: true
+      - name: date
+        label: 發布日期
+        type: date
+      - name: body
+        label: 公告內容
+        type: rich-text
